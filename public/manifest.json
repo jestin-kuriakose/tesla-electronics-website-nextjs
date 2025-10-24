@@ -1,0 +1,25 @@
+{
+  "name": "Tesla Electronics - Global Industrial Procurement",
+  "short_name": "Tesla Electronics",
+  "description": "Comprehensive procurement and logistics solutions for the oil & gas industry",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0F75BC",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/images/logo/logo-icon.png",
+      "sizes": "1755x1687",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon.ico",
+      "sizes": "any",
+      "type": "image/x-icon"
+    }
+  ],
+  "categories": ["business", "productivity"],
+  "lang": "en-US"
+}
